@@ -1,2 +1,2 @@
 # Mobita
-Sistema de vendas e manutenção Mobita
+Sistema de manutenção Mobita
